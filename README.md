@@ -5,7 +5,8 @@ It supports separate **development** and **production** environments, and now in
 Helper scripts make it easy to start, stop, or rebuild both the app and the logging stack.
 
 ---
-
+yesmina
+yesmina
 ## Architecture
 
 The application consists of the following services:
