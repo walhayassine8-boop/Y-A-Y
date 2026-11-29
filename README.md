@@ -1,8 +1,10 @@
 # Full-Stack Application with Docker Compose (Multi-Environment + Logging Setup)
 
-This project is a fullstack application developed by Developer A. that demonstrates how to containerize a Node.js backend, a Vue.js frontend, and a MongoDB database using **Docker** and **Docker Compose**.  
-It supports separate **development** and **production** environments, and now includes an integrated **ELK logging stack (Elasticsearch, Logstash, Kibana)** for centralized log management and monitoring.  
-Helper scripts make it easy to start, stop, or rebuild both the app and the logging stack.
+This project is a full-stack application developed collaboratively by Developer A and Developer B that demonstrates how to containerize a Node.js backend, a Vue.js frontend, and a MongoDB database using **Docker** and **Docker Compose**.
+
+> > > > > > > developer-B
+> > > > > > > It supports separate **development** and **production** environments, and now includes an integrated **ELK logging stack (Elasticsearch, Logstash, Kibana)** for centralized log management and monitoring.  
+> > > > > > > Helper scripts make it easy to start, stop, or rebuild both the app and the logging stack.
 
 ---
 
