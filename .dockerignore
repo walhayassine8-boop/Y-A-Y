@@ -3,4 +3,5 @@
 **/.cache
 .git
 .env
+.env.*
 env/*.local
