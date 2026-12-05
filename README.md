@@ -230,3 +230,5 @@ docker volume rm fullstack-docker-app_elasticsearch-data
 
 Originally built as a demo of Docker and Docker Compose for full-stack development.  
 Now enhanced with multi-environment support and a complete ELK logging stack for real-time log monitoring and analysis.
+
+This section was added during the accidental commit scenario.
