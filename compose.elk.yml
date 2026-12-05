@@ -42,9 +42,9 @@ services:
     volumes:
       - ./logstash/config/logstash.conf:/usr/share/logstash/pipeline/logstash.conf:ro
     ports:
-      - "5044:5044"
-      - "9600:9600"
-      - "2000:2000"
+    - "5044:5044"
+    - "9600:9600"
+    - "4000:4000"
     networks:
       - elk
     depends_on:
