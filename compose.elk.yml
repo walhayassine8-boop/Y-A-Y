@@ -43,8 +43,8 @@ services:
       - ./logstash/config/logstash.conf:/usr/share/logstash/pipeline/logstash.conf:ro
     ports:
       - "5044:5044"
-      - "9600:9600"
-      - "5000:5000"
+      - "8600:8600"
+      - "8000:8000"
     networks:
       - elk
     depends_on:

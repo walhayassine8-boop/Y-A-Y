@@ -7,6 +7,8 @@ Helper scripts make it easy to start, stop, or rebuild both the app and the logg
 ---
 yesmina
 yesmina
+hello
+yesmina 
 ## Architecture
 
 The application consists of the following services:
